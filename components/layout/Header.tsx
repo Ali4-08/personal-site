@@ -1,4 +1,4 @@
-// components/layout.tsx
+// components/layout/Header.tsx
 
 import {
   House,
@@ -9,6 +9,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import Link from "next/link";
+import { ThemeToggle } from "./ToggleTheme";
 
 type LinkItem = {
   href: string;
@@ -41,12 +42,13 @@ export function Header() {
                 href={link.href}
                 className="flex items-center gap-2 text-sm text-muted transition-colors hover:text-accent"
               >
-                <Icon className="size-4" />
+                <Icon className="size-4" strokeWidth={2} />
                 {link.label}
               </Link>
             );
           })}
         </nav>
+        <ThemeToggle />
       </div>
     </header>
   );

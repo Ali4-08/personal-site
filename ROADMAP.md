@@ -55,29 +55,28 @@ Lighthouse موبایل ≥ 95 در هر چهار شاخص
 - [x] جمله Hero نهایی شد: «از وب‌سایت کسب‌وکار تا پنل مدیریت؛ طراحی و توسعه‌ی سیستم‌های وب.» + زیرعنوان «توسعه‌دهنده فرانت‌اند و فول‌استک — سه پروژه، هر سه در صفحه اول گوگل.»
 
 ### روز ۲ — پایه، دامنه، آنلاین
-- [ ] ثبت دامنه abnextdev.ir (شناسه ایرنیک + احراز هویت، صبح ۱۰–۱۴)
-- [ ] create-next-app@latest (App Router + TS strict + Tailwind v4)
-- [ ] lang="fa" dir="rtl"
-- [ ] کپی فونت‌ها از پروژه باشگاه + next/font/local
-- [ ] Layout + Header + Footer (همین امروز)
-- [ ] .gitignore: .env.local و tsconfig.tsbuildinfo
-- [ ] GitHub + دیپلوی Vercel
-- [ ] تست اتصال دامنه .ir به Vercel ← نقطه تصمیم
-- [ ] در صورت شکست: مهاجرت به لیارا (Next.js) و تغییر DNS
-- [ ] تست باز شدن سایت و دمو بدون VPN روی موبایل
+- [x] ثبت دامنه abnextdev.ir (شناسه ایرنیک + احراز هویت، صبح ۱۰–۱۴)
+- [x] create-next-app@latest (App Router + TS strict + Tailwind v4)
+- [x] lang="fa" dir="rtl"
+- [x] کپی فونت‌ها از پروژه باشگاه + next/font/local
+- [x] Layout + Header + Footer (همین امروز)
+- [x] .gitignore: .env.local و tsconfig.tsbuildinfo
+- [x] GitHub + دیپلوی Vercel
+- [x] تست اتصال دامنه .ir به Vercel ← نقطه تصمیم
+- [x] در صورت شکست: مهاجرت به لیارا (Next.js) و تغییر DNS
+- [x] تست باز شدن سایت و دمو بدون VPN روی موبایل
 - خروجی: لینک آنلاین قابل ارسال
 
 ### روز ۳ — سیستم طراحی و زیرساخت تم
-- [ ] globals.css با @theme: توکن‌های معنایی (bg/surface/text/muted/border/accent)
-- [ ] مقیاس فاصله: 4/8/12/16/24/32/48/64/96/128
-- [ ] مقیاس فونت سیال: 14/16/20/25/31/39/49/61 (clamp فقط تیترها)
-- [ ] لایه تم: data-theme روی html + اسکریپت ضد فلش (بدون کتابخانه)
-- [ ] تعریف مقادیر توکن‌ها برای تم تاریک (بدون کلید UI فعلاً)
-- [ ] leading: پاراگراف 1.7–1.8 / تیتر 1.2–1.3، عرض خط ~60ch
-- [ ] بدون letter-spacing روی فارسی
-- [ ] focus-visible + prefers-reduced-motion سراسری
-- [ ] lib/types.ts: type Project + content/projects.ts (بدون any)
-- خروجی: سیستم طراحی + تم آماده + داده type-safe
+- [x] globals.css با @theme: توکن‌های معنایی (bg/surface/text/muted/border/accent)
+- [x] @custom-variant dark + بازنویسی متغیرها در .dark
+- [x] تم با next-themes (attribute="class"، defaultTheme="system"، disableTransitionOnChange)
+- [x] ThemeProvider + ThemeToggle (ماه/خورشید، lucide-react)
+- [x] leading: پاراگراف 1.75 / تیتر 1.25، عرض خط 60ch
+- [x] بدون letter-spacing روی فارسی
+- [x] focus-visible + prefers-reduced-motion سراسری
+- [x] lib/types.ts: type Project + content/projects.ts (بدون any)
+- خروجی: سیستم طراحی + تم آماده + داده type-safe ✅
 
 ### روز ۴ — کامپوننت‌های پایه
 - [ ] Container / Section / SectionTitle
