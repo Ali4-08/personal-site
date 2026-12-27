@@ -52,7 +52,16 @@ about/page.tsx # درباره من
 contact/page.tsx # تماس
 services/page.tsx # خدمات (۳ پکیج)
 components/
-ui/ # Button, Card, Section, Container, Badge
+home/
+    Hero.tsx
+    ProofCard.tsx
+ui/
+    Container.tsx
+    Section.tsx
+    SectionTitle.tsx
+    Button.tsx
+    Card.tsx
+    Badge.tsx
 layout/ # Header, Footer, ThemeToggle
 projects/ # ProjectCard, ProofShot
 content/
@@ -76,7 +85,7 @@ images/ # اسکرین‌شات پروژه‌ها
 | ۱ | محتوا و مدرک (بدون کد) | 🔄 | content.md | در حال انجام |
 | ۲ | پایه، آنلاین (بدون دامنه) | ✅ | GitHub + Vercel | Header با lucide-react، فونت local |
 | ۳ | سیستم طراحی و زیرساخت تم | ✅ | globals.css + ThemeProvider + ThemeToggle + types + projects | تم روشن/تاریک با next-themes، داده type-safe |
-| ۴ | کامپوننت‌های پایه | ⏳ | — | — |
+| ۴ | کامپوننت‌های پایه | ✅ | Container, Section, SectionTitle, Button, Card, Badge | max-w-7xl، تست دو تم |
 | ۵ | Hero + مدرک + شروع درآمد | ⏳ | — | — |
 | ۶ | Projects و Case Study | ⏳ | — | — |
 | ۷ | فروش + کلید تم | ⏳ | — | — |
@@ -119,6 +128,13 @@ images/ # اسکرین‌شات پروژه‌ها
 | [1405/10/05] | توکن‌های رنگ معنایی در @theme + بازنویسی در .dark | تغییر تم خودکار بدون dark: prefix |
 | [1405/10/05] | داده پروژه‌ها: content/projects.ts با type Project | type-safe، بدون any |
 | [1405/10/05] | proofImage: یک تصویر SERP برای هر پروژه | فعلاً کافی؛ در صورت نیاز به proofImages گسترش |
+| [1405/10/06] | Container: max-w-7xl (۱۲۸۰px) + px-4 md:px-6 lg:px-8 | فضای بیشتر در دسکتاپ |
+| [1405/10/06] | Header/Footer هم به max-w-7xl تغییر کردند | هماهنگی با Container |
+| [1405/10/06] | Section: تگ <section> (نه <div>) | معنایی + SEO + دسترس‌پذیری |
+| [1405/10/06] | Button: children (نه label prop) | استاندارد React، انعطاف‌پذیر برای آیکون + متن |
+| [1405/10/06] | Button sm: py-1.5 (نه py-1.6) | Tailwind کلاس py-1.6 ندارد |
+| [1405/10/06] | Button: prop `href` اختیاری → رندر Link به جای button | جلوگیری از HTML نامعتبر `<button><a>`, بدون asChild |
+| [1405/10/06] | Button: type="button" پیش‌فرض | جلوگیری از submit ناخواسته در فرم‌ها |
 
 ---
 
@@ -136,11 +152,6 @@ images/ # اسکرین‌شات پروژه‌ها
 
 ## ۶. یادداشت‌های روزانه
 
-### روز ۱ — [تاریخ]
-- چه کردم:
-- خروجی:
-- مشکل:
-
 ### روز ۲ — [1405/10/05]
 - چه کردم: create-next-app، Layout + Header + Footer با lucide-react، فونت local، GitHub + Vercel
 - خروجی: https://personal-site-gamma-gray-33.vercel.app/
@@ -152,6 +163,11 @@ images/ # اسکرین‌شات پروژه‌ها
 - چه کردم: globals.css با توکن‌های معنایی + @custom-variant dark. ThemeProvider و ThemeToggle با next-themes. lib/types.ts و content/projects.ts.
 - خروجی: تم روشن/تاریک کار می‌کند، داده پروژه‌ها type-safe
 - مشکل: —
+
+### روز ۴ — [1405/10/06]
+- چه کردم: Container (max-w-7xl)، Section، SectionTitle، Button (3 variant, 3 size, children)، Card، Badge. تست ۳۷۵/۱۴۴۰ و دو تم.
+- خروجی: components/ui/
+- مشکل: py-1.6 در Button اصلاح شد به py-1.5. Section از div به section تغییر کرد.
 
 ---
 

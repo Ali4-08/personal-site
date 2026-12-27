@@ -9,7 +9,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import Link from "next/link";
-import { ThemeToggle } from "./ToggleTheme";
+import { ThemeToggle } from "./ThemeToggle";
 
 type LinkItem = {
   href: string;
@@ -28,7 +28,7 @@ const links: LinkItem[] = [
 export function Header() {
   return (
     <header className="border-b border-border bg-background">
-      <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
         <Link href="/" className="text-lg font-bold text-accent">
           ABNextDev
         </Link>

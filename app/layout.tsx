@@ -18,13 +18,17 @@ const vazirmatn = localFont({
 const inter = localFont({
   src: [
     { path: "./fonts/Inter-Regular.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/Inter-Bold.woff2", weight: "700", style: "normal" },
   ],
   display: "swap",
   variable: "--font-inter",
 });
 
 export const metadata: Metadata = {
-  title: "ABNextDev - توسعه دهنده فرانت‌اند و فول‌ا‌تک",
+   title: {
+    default: "ABNextDev | توسعه‌دهنده فرانت‌اند و فول‌استک",
+    template: "%s | ABNextDev",
+  },
   description: "از وب‌سایت کسب و کار تا پنل مدیریت; طراحی و توسعه سیستم های وب",
 };
 

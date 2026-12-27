@@ -79,13 +79,13 @@ Lighthouse موبایل ≥ 95 در هر چهار شاخص
 - خروجی: سیستم طراحی + تم آماده + داده type-safe ✅
 
 ### روز ۴ — کامپوننت‌های پایه
-- [ ] Container / Section / SectionTitle
-- [ ] Button (primary/secondary/ghost) + focus + disabled
-- [ ] Card / Badge
-- [ ] next/image + aspect-ratio + sizes + alt
-- [ ] min-width:0 روی فلکس با متن طولانی
-- [ ] تست ۳۷۵ و ۱۴۴۰ همان روز
-- [ ] تست هر کامپوننت در هر دو تم
+- [x] Container / Section / SectionTitle
+- [x] Button (primary/secondary/ghost) + focus + disabled
+- [x] Card / Badge
+- [x] next/image + aspect-ratio + sizes + alt
+- [x] min-width:0 روی فلکس با متن طولانی
+- [x] تست ۳۷۵ و ۱۴۴۰ همان روز
+- [x] تست هر کامپوننت در هر دو تم
 
 ### روز ۵ — Hero + مدرک + شروع درآمد 🚀
 - [ ] وایرفریم Hero با دلیل → متن علی → کد → تایپ علی → ریویو
