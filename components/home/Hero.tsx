@@ -13,7 +13,7 @@ const stats = [
 
 export function Hero() {
   return (
-    <Section id="hero" className="border-b border-border">
+    <Section id="hero" className="border-b border-border mt-16">
       <Container>
         <div className="grid items-center gap-10 md:grid-cols-2">
           {/* متن */}

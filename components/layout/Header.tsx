@@ -27,7 +27,8 @@ const links: LinkItem[] = [
 
 export function Header() {
   return (
-    <header className="border-b border-border bg-background">
+    <header className="border-b border-border bg-background/85 backdrop-blur-sm fixed top-0 inset-x-0 ">
+      
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
         <Link href="/" className="text-lg font-bold text-accent">
           ABNextDev
