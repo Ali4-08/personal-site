@@ -15,6 +15,7 @@ export type Project = {
   demoUrl?: string;
   repoUrl?: string;
   proofImage?: string;
+  heroImage?: string;
   featured: boolean;
   order: number;
 };
