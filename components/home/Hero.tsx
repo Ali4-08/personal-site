@@ -19,7 +19,7 @@ export function Hero() {
           {/* متن */}
           <div className="min-w-0 text-center md:text-right">
             <h1 className="text-2xl font-bold leading-tight text-text md:text-3xl">
-              از وب‌ سایت کسب‌ و کار تا پنل مدیریت؛ طراحی و توسعه‌ی سیستم‌های وب
+              طراحی و توسعه‌ی سیستم‌های وب؛ از وب‌ سایت کسب‌ و کار تا پنل مدیریت
             </h1>
             <p className="mt-4 text-base text-muted md:text-lg">
               توسعه‌ دهنده فرانت‌ اند و فول‌ استک — سه پروژه، دو پروژه در صفحه
@@ -28,7 +28,7 @@ export function Hero() {
 
             {/* دکمه ها */}
             <div className="mt-8 flex flex-wrap gap-3 justify-center md:justify-start">
-              <Button href="/contact">تماس با من</Button>
+              <Button href="/contact">تماس جهت مشاوره</Button>
               <Button variant="secondary" href="/projects">
                 مشاهده پروژه‌ها
               </Button>
