@@ -46,12 +46,16 @@ app/
 fonts/ # Vazirmatn, Inter
 layout.tsx # چیدمان کلی (Header, Footer)
 page.tsx # صفحه اصلی
-projects/page.tsx # نمونه‌کارها
-projects/[slug]/page.tsx # case study هر پروژه
+projects/
+    page.tsx
+    [slug]/page.tsx
 about/page.tsx # درباره من
 contact/page.tsx # تماس
 services/page.tsx # خدمات (۳ پکیج)
 components/
+projects/
+    ProjectCard.tsx
+    ProofShot.tsx
 home/
     Hero.tsx
     ProofCard.tsx
@@ -62,8 +66,13 @@ ui/
     Button.tsx
     Card.tsx
     Badge.tsx
-layout/ # Header, Footer, ThemeToggle
-projects/ # ProjectCard, ProofShot
+layout/
+    Header.tsx
+    Footer.tsx
+    ThemeToggle.tsx
+projects/
+    ProjectCard.tsx
+    ProofShot.tsx
 content/
 content.md # همه متن‌ها (قبل از کد نوشته شده)
 projects.ts # داده type-safe پروژه‌ها
@@ -87,7 +96,7 @@ images/ # اسکرین‌شات پروژه‌ها
 | ۳ | سیستم طراحی و زیرساخت تم | ✅ | globals.css + ThemeProvider + ThemeToggle + types + projects | تم روشن/تاریک با next-themes، داده type-safe |
 | ۴ | کامپوننت‌های پایه | ✅ | Container, Section, SectionTitle, Button, Card, Badge | max-w-7xl، تست دو تم |
 | ۵ | Hero + مدرک + شروع درآمد | 🔄 | Hero + ProofCard (بلوک داده متنی) | تست ۵ ثانیه و پروپوزال باقی |
-| ۶ | Projects و Case Study | ⏳ | — | — |
+| ۶ | Projects و Case Study | ✅ | ProjectCard, ProofShot, /projects, /projects/[slug], صفحه اصلی با پروژه‌های منتخب | تست شد |
 | ۷ | فروش + کلید تم | ⏳ | — | — |
 | ۸ | ممیزی و سئو | ⏳ | — | — |
 | ۹ | بسته‌بندی | ⏳ | — | — |
@@ -143,6 +152,13 @@ images/ # اسکرین‌شات پروژه‌ها
 | [1405/10/07] | `Button`: `type="button"` پیش‌فرض | جلوگیری از submit ناخواسته در فرم‌ها |
 | [1405/10/07] | نوار مدرک Hero: ۳ پروژه تحویل‌شده، ۲ رتبه صفحه اول، ۱ سیستم مدیریتی | اعداد قابل اثبات |
 | [1405/10/07] | ABNextDev پروژه چهارم — در `/projects` با `featured: false`، نه در Hero | جلوگیری از خودارجاعی |
+| [1405/10/08] | ProjectCard: نتیجه با text-accent برجسته‌تر از تصویر | طبق چک‌لیست — نتیجه مهم‌تر از تصویر |
+| [1405/10/08] | /projects/[slug]: params به صورت Promise + await (Next.js 15) | الزام Next.js 15+ |
+| [1405/10/08] | generateMetadata پویا برای هر پروژه | SEO — title و description اختصاصی |
+| [1405/10/08] | ProofShot: figure + figcaption + aspect-video + object-cover object-top | معنایی + برش از بالا |
+| [1405/10/08] | باکس سه نقش PowerFit: سه دکمه جدا به دموی زنده | کارفرما هر نقش را تست کند |
+| [1405/10/08] | صفحه اصلی: Hero + پروژه‌های منتخب (featured: true) | ABNextDev در صفحه اصلی نیست |
+| [1405/10/08] | /projects: grid md:grid-cols-2 lg:grid-cols-3 | موبایل تک‌ستونه، دسکتاپ سه‌ستونه |
 
 ---
 
@@ -181,6 +197,11 @@ images/ # اسکرین‌شات پروژه‌ها
 - چه کردم: Hero با ProofCard (بلوک داده متنی، دو مقدار)، نوار مدرک، CTA با Button href
 - خروجی: Hero کامل در صفحه اصلی
 - مشکل: تست ۵ ثانیه روی ۳ نفر و شروع پروپوزال‌ها باقی مانده
+
+### روز ۶ — [1405/10/08]
+- چه کردم: ProjectCard، ProofShot، صفحه /projects، صفحه /projects/[slug] با STAR، باکس سه نقش PowerFit، صفحه اصلی با پروژه‌های منتخب
+- خروجی: همه صفحات پروژه + صفحه اصلی کامل
+- مشکل: —
 
 ---
 

@@ -16,6 +16,7 @@ export function Hero() {
     <Section id="hero" className="border-b border-border mt-16">
       <Container>
         <div className="grid items-center gap-10 md:grid-cols-2">
+         
           {/* متن */}
           <div className="min-w-0 text-center md:text-right">
             <h1 className="text-2xl font-bold leading-tight text-text md:text-3xl">
@@ -29,6 +30,7 @@ export function Hero() {
             {/* دکمه ها */}
             <div className="mt-8 flex flex-wrap gap-3 justify-center md:justify-start">
               <Button href="/contact">تماس جهت مشاوره</Button>
+
               <Button variant="secondary" href="/projects">
                 مشاهده پروژه‌ها
               </Button>

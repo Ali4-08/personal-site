@@ -17,7 +17,7 @@ export default function ProjectsPage() {
   const sorted = [...projects].sort((a, b) => a.order - b.order);
 
   return (
-    <Section id="projects">
+    <Section id="projects" className="mt-16">
       <Container>
         <SectionTitle>پروژه‌ها</SectionTitle>
         <p className="mt-3 max-w-[60ch] text-muted">

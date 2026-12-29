@@ -6,7 +6,7 @@ import React from "react";
 type SectionProps = {
     className?: string;
     children: React.ReactNode;
-    id: string;
+    id?: string;
 }
 
 export function Section({

@@ -96,14 +96,14 @@ Lighthouse موبایل ≥ 95 در هر چهار شاخص
 - [x] از امروز: روزی ۳ پروپوزال در پونیشا/کارلنسر
 
 ### روز ۶ — Projects و Case Study
-- [ ] ProjectCard: نتیجه برجسته‌تر از تصویر
-- [ ] ترتیب: PowerFit → تاک سرویس → فولاد سرویس
-- [ ] /projects/[slug] با await params + generateMetadata
-- [ ] ساختار STAR
-- [ ] باکس دمو سه نقش در صفحه PowerFit
-- [ ] ProofShot: اسکرین‌شات SERP تاریخ‌دار
-- [ ] پروژه ۴: ABNextDev — سایت شخصی با بودجه عملکرد (در /projects و README، نه Hero)
-- [ ] لینک مستقیم هر case study برای پروپوزال
+- [x] ProjectCard: نتیجه برجسته‌تر از تصویر
+- [x] ترتیب: PowerFit → تاک سرویس → فولاد سرویس
+- [x] /projects/[slug] با await params + generateMetadata
+- [x] ساختار STAR
+- [x] باکس دمو سه نقش در صفحه PowerFit
+- [x] ProofShot: اسکرین‌شات SERP تاریخ‌دار
+- [x] پروژه ۴: ABNextDev — سایت شخصی با بودجه عملکرد (در /projects و README، نه Hero)
+- [x] لینک مستقیم هر case study برای پروپوزال
 
 ### روز ۷ — فروش + کلید تم
 - [ ] Services (۳ پکیج) / Process (۴ مرحله)
