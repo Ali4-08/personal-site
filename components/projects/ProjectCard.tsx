@@ -19,6 +19,7 @@ export function ProjectCard({ project }: { project: Project }) {
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover object-top transition-transform duration-300 group-hover:scale-105"
+            loading="eager"
           />
         </div>
       )}

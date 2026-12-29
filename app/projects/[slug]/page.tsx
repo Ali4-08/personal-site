@@ -126,7 +126,7 @@ export default async function ProjectPage({ params }: Props) {
             <div className="mt-2">
               <ProofShot
                 src={project.proofImage}
-                alt={`اسکرین‌شات SERP برای ${project.title}`}
+                alt={`اسکرین‌ شات SERP برای ${project.title}`}
               />
             </div>
           </div>

@@ -17,6 +17,7 @@ export function ProofShot({ src, alt }: ProofShotProps) {
           fill
           sizes="(max-width: 768px) 100vw, 50vw"
           className="object-cover object-top"
+          loading="eager"
         />
       </div>
       <figcaption className="border-t border-border bg-surface px-3 py-2 text-xs text-muted">
