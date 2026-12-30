@@ -25,11 +25,37 @@ const inter = localFont({
 });
 
 export const metadata: Metadata = {
-   title: {
-    default: "ABNextDev | توسعه‌دهنده فرانت‌اند و فول‌استک",
-    template: "%s | ABNextDev",
+  metadataBase: new URL("https://abnextdev.ir"),
+  title: {
+    default: "ABNextDev — توسعه‌ دهنده فرانت‌ اند و فول‌ استک",
+    template: "%s — ABNextDev",
   },
-  description: "از وب‌سایت کسب و کار تا پنل مدیریت; طراحی و توسعه سیستم های وب",
+  description:
+    "از وب‌ سایت کسب و کار تا پنل مدیریت؛ طراحی و توسعه‌ ی سیستم‌ های وب. سه پروژه تحویل‌ شده، دو سایت در صفحه اول گوگل.",
+  openGraph: {
+    type: "website",
+    locale: "fa_IR",
+    url: "https://abnextdev.ir",
+    siteName: "ABNextDev",
+    title: "ABNextDev — توسعه‌ دهنده فرانت‌ اند و فول‌ استک",
+    description:
+      "از وب‌ سایت کسب‌ و کار تا پنل مدیریت؛ طراحی و توسعه‌ ی سیستم‌ های وب.",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "ABNextDev — توسعه‌ دهنده فرانت‌ اند و فول‌ استک",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ABNextDev — توسعه‌ دهنده فرانت‌ اند و فول‌ استک",
+    description:
+      "از وب‌ سایت کسب‌ و کار تا پنل مدیریت؛ طراحی و توسعه‌ ی سیستم‌ های وب.",
+    images: ["/og-image.png"],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -43,6 +69,28 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <ThemeProvider>
+          
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "Person",
+                name: "علی باقری",
+                alternateName: "ABNextDev",
+                url: "https://abnextdev.ir",
+                email: "abnextdev@gmail.com",
+                telephone: "+989130004240",
+                jobTitle: "توسعه‌ دهنده فرانت‌ اند و فول‌ استک",
+                knowsAbout: ["React", "Next.js", "PostgreSQL", "Tailwind CSS"],
+                sameAs: [
+                  "https://github.com/Ali4-08",
+                  "https://t.me/ABNextDev2",
+                ],
+              }),
+            }}
+          />
+
           <Header />
           <main className="flex-1 pt-16">{children}</main>
           <Footer />

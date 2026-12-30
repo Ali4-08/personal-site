@@ -20,7 +20,7 @@ export function Hero() {
           {/* متن */}
           <div className="min-w-0 text-center md:text-right">
             <h1 className="text-2xl font-bold leading-tight text-text md:text-3xl">
-              طراحی و توسعه‌ی سیستم‌های وب؛ از وب‌ سایت کسب‌ و کار تا پنل مدیریت
+              طراحی و توسعه‌ سیستم‌های وب؛ از وب‌ سایت کسب‌ و کار تا پنل مدیریت
             </h1>
             <p className="mt-4 text-base text-muted md:text-lg">
               توسعه‌ دهنده فرانت‌ اند و فول‌ استک — سه پروژه، دو پروژه در صفحه
