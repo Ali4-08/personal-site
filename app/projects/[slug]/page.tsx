@@ -34,7 +34,7 @@ export default async function ProjectPage({ params }: Props) {
   if (!project) notFound();
 
   return (
-    <Section className="mt-16">
+    <Section>
       <Container>
         <Button href="/projects" className="group text-sm">
             <ArrowRight className="size-5 group-hover:translate-x-1 transition-all duration-300" />

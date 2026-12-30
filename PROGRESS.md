@@ -96,7 +96,7 @@ images/ # اسکرین‌شات پروژه‌ها
 | ۳ | سیستم طراحی و زیرساخت تم | ✅ | globals.css + ThemeProvider + ThemeToggle + types + projects | تم روشن/تاریک با next-themes، داده type-safe |
 | ۴ | کامپوننت‌های پایه | ✅ | Container, Section, SectionTitle, Button, Card, Badge | max-w-7xl، تست دو تم |
 | ۵ | Hero + مدرک + شروع درآمد | 🔄 | Hero + ProofCard (بلوک داده متنی) | تست ۵ ثانیه و پروپوزال باقی |
-| ۶ | Projects و Case Study | ✅ | ProjectCard, ProofShot, /projects, /projects/[slug], صفحه اصلی با پروژه‌های منتخب | تست شد |
+| ۶ | Projects و Case Study | ✅ | ProjectCard, ProofShot, /projects, /projects/[slug], صفحه اصلی با پروژه‌های منتخب | تست شد |پروژه‌های منتخب | تست شد |
 | ۷ | فروش + کلید تم | ⏳ | — | — |
 | ۸ | ممیزی و سئو | ⏳ | — | — |
 | ۹ | بسته‌بندی | ⏳ | — | — |
@@ -159,6 +159,17 @@ images/ # اسکرین‌شات پروژه‌ها
 | [1405/10/08] | باکس سه نقش PowerFit: سه دکمه جدا به دموی زنده | کارفرما هر نقش را تست کند |
 | [1405/10/08] | صفحه اصلی: Hero + پروژه‌های منتخب (featured: true) | ABNextDev در صفحه اصلی نیست |
 | [1405/10/08] | /projects: grid md:grid-cols-2 lg:grid-cols-3 | موبایل تک‌ستونه، دسکتاپ سه‌ستونه |
+| [1405/10/08] | ProjectCard: نتیجه با text-accent برجسته‌تر از تصویر | طبق چک‌لیست — نتیجه مهم‌تر از تصویر |
+| [1405/10/08] | /projects/[slug]: params به صورت Promise + await (Next.js 15) | الزام Next.js 15+ |
+| [1405/10/08] | generateMetadata پویا برای هر پروژه | SEO — title و description اختصاصی |
+| [1405/10/08] | ProofShot: figure + figcaption + aspect-video + object-cover object-top | معنایی + برش از بالا |
+| [1405/10/08] | باکس سه نقش PowerFit: سه دکمه جدا به دموی زنده | کارفرما هر نقش را تست کند |
+| [1405/10/08] | صفحه اصلی: Hero + پروژه‌های منتخب (featured: true) | ABNextDev در صفحه اصلی نیست |
+| [1405/10/08] | /projects: grid md:grid-cols-2 lg:grid-cols-3 | موبایل تک‌ستونه، دسکتاپ سه‌ستونه |
+| [1405/10/08] | Header موبایل: منوی کشویی با max-h + transition (بدون کتابخانه انیمیشن) | طبق بودجه عملکرد — صفر کتابخانه انیمیشن |
+| [1405/10/08] | Header موبایل: overlay با bg-black/50 + z-40 + بستن با کلیک | کاربر نتواند روی پس‌زمینه کلیک کند |
+| [1405/10/08] | Header موبایل: قفل اسکرول بدنه با useEffect (overflow: hidden) | جلوگیری از اسکرول پس‌زمینه |
+| [1405/10/08] | Header: bg-bg/85 + backdrop-blur-sm (fixed) | افکت شیشه‌ای، محتوا زیر هدر نرود (pt-16 روی main) |
 
 ---
 
@@ -201,6 +212,11 @@ images/ # اسکرین‌شات پروژه‌ها
 ### روز ۶ — [1405/10/08]
 - چه کردم: ProjectCard، ProofShot، صفحه /projects، صفحه /projects/[slug] با STAR، باکس سه نقش PowerFit، صفحه اصلی با پروژه‌های منتخب
 - خروجی: همه صفحات پروژه + صفحه اصلی کامل
+- مشکل: —
+
+### روز ۶ — [1405/10/08]
+- چه کردم: ProjectCard، ProofShot، صفحه /projects، صفحه /projects/[slug] با STAR، باکس سه نقش PowerFit، صفحه اصلی با پروژه‌های منتخب. هدر موبایل با منوی کشویی، overlay و قفل اسکرول.
+- خروجی: همه صفحات پروژه + صفحه اصلی کامل + هدر موبایل کامل
 - مشکل: —
 
 ---
