@@ -10,7 +10,7 @@ import { projects } from "@/content/projects";
 export const metadata: Metadata = {
   title: "پروژه‌ها — ABNextDev",
   description:
-    "نمونه‌کارهای ABNextDev: سیستم مدیریت باشگاه، سایت‌های تجاری با رتبه صفحه اول گوگل، و سایت شخصی.",
+    "نمونه‌کارهای ABNextDev: سیستم مدیریت باشگاه، سایت‌ های تجاری با رتبه صفحه اول گوگل، و سایت شخصی.",
 };
 
 export default function ProjectsPage() {

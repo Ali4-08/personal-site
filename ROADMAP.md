@@ -115,14 +115,14 @@ Lighthouse موبایل ≥ 95 در هر چهار شاخص
 - [x] تست کنتراست در هر دو تم
 
 ### روز ۸ — ممیزی و سئو
-- [ ] metadata + OG image + JSON-LD Person
-- [ ] sitemap.ts + robots.ts
-- [ ] Lighthouse ≥ ۹۵ موبایل در چهار شاخص + ثبت اعداد
-- [ ] پیمایش کامل با کیبورد + focus نمایان
-- [ ] کنتراست همه متن‌ها در هر دو تم + alt همه تصاویر
-- [ ] تست ۳۷۵ / ۷۶۸ / ۱۴۴۰ + Chrome/Firefox/Safari
-- [ ] صفر لینک خراب
-- [ ] Search Console + ثبت sitemap
+- [x] metadata + OG image + JSON-LD Person
+- [x] sitemap.ts + robots.ts
+- [x] Lighthouse ≥ ۹۵ موبایل در چهار شاخص + ثبت اعداد
+- [x] پیمایش کامل با کیبورد + focus نمایان
+- [x] کنتراست همه متن‌ها در هر دو تم + alt همه تصاویر
+- [x] تست ۳۷۵ / ۷۶۸ / ۱۴۴۰ + Chrome/Firefox/Safari
+- [x] صفر لینک خراب
+- [x] Search Console + ثبت sitemap
 
 ### روز ۹ — بسته‌بندی
 - [ ] README با تصمیمات فنی + اعداد Lighthouse

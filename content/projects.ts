@@ -70,11 +70,12 @@ export const projects: Project[] = [
     decision:
   "بودجه عملکرد: LCP < 1.5s، JS < 100KB، Lighthouse ≥ 95. توکن‌ های معنایی. تم روشن/تاریک با next-themes. ساختار کامپوننت اختصاصی.",
     result:
-    "Lighthouse ≥ ۹۸ در هر چهار شاخص (موبایل). LCP [0.8]s، JS [70.6]KB — با بودجه عملکرد سخت‌ گیرانه.",
+    "Lighthouse ≥ ۹۵ در هر چهار شاخص (موبایل). LCP [0.8]s، JS [70.6]KB — با بودجه عملکرد سخت‌ گیرانه.",
     stack: ["Next.js", "Tailwind CSS", "TypeScript"],
     demoUrl: "https://abnextdev.ir",
     repoUrl: "https://github.com/Ali4-08/personal-site",
     proofImage: "/images/proof/lighthouse.webp",
+    heroImage: "/images/proof/lighthouse.webp",
     featured: false,
     order: 4,
   },
