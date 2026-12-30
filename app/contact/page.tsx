@@ -26,19 +26,19 @@ export default function ContactPage() {
           برای شروع پروژه یا هر سوالی، از راه‌ های زیر تماس بگیرید.
         </p>
 
-        <div className="mt-8 grid gap-4 md:grid-cols-3">
-          <a href="tel:09130004240" className="rounded-lg border border-border bg-surface p-4 transition-colors hover:border-accent">
+        <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+          {/* <a href="tel:09130004240" className="rounded-lg border border-border bg-surface p-4 transition-colors hover:border-accent">
             <p className="text-sm text-muted">تلفن</p>
             <p className="mt-1 text-base font-medium text-text" dir="ltr">09130004240</p>
-          </a>
+          </a> */}
           <a href="https://t.me/ABNextDev2" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-border bg-surface p-4 transition-colors hover:border-accent">
             <p className="text-sm text-muted">تلگرام</p>
             <p className="mt-1 text-base font-medium text-text" dir="ltr">@ABNextDev2</p>
           </a>
-          <a href="https://wa.me/989130004240" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-border bg-surface p-4 transition-colors hover:border-accent">
+          {/* <a href="https://wa.me/989130004240" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-border bg-surface p-4 transition-colors hover:border-accent">
             <p className="text-sm text-muted">واتس‌اپ</p>
             <p className="mt-1 text-base font-medium text-text" dir="ltr">09130004240</p>
-          </a>
+          </a> */}
           <a href="mailto:abnextdev@gmail.com" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-border bg-surface p-4 transition-colors hover:border-accent">
             <p className="text-sm text-muted">ایمیل</p>            
             <p className="mt-1 text-base font-medium text-text" dir="ltr">abnextdev@gmail.com</p>            
