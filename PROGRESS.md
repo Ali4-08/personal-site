@@ -170,6 +170,7 @@ images/ # اسکرین‌شات پروژه‌ها
 | [1405/10/08] | Header موبایل: overlay با bg-black/50 + z-40 + بستن با کلیک | کاربر نتواند روی پس‌زمینه کلیک کند |
 | [1405/10/08] | Header موبایل: قفل اسکرول بدنه با useEffect (overflow: hidden) | جلوگیری از اسکرول پس‌زمینه |
 | [1405/10/08] | Header: bg-bg/85 + backdrop-blur-sm (fixed) | افکت شیشه‌ای، محتوا زیر هدر نرود (pt-16 روی main) |
+| [1405/10/09] | پروژه ABNextDev: result با اعداد واقعی (LCP 0.8s، JS 70.6KB، Lighthouse ≥ 95)، demoUrl = abnextdev.ir، proofImage = اسکرین‌شات Lighthouse | «مدرک» واقعی برای بودجه عملکرد |
 
 ---
 
@@ -218,6 +219,9 @@ images/ # اسکرین‌شات پروژه‌ها
 - چه کردم: ProjectCard، ProofShot، صفحه /projects، صفحه /projects/[slug] با STAR، باکس سه نقش PowerFit، صفحه اصلی با پروژه‌های منتخب. هدر موبایل با منوی کشویی، overlay و قفل اسکرول.
 - خروجی: همه صفحات پروژه + صفحه اصلی کامل + هدر موبایل کامل
 - مشکل: —
+
+### روز ۸ (ادامه) — [1405/10/09]
+- پروژه ABNextDev: result با LCP 0.8s و JS 70.6KB، demoUrl به abnextdev.ir، proofImage اضافه شد
 
 ---
 
